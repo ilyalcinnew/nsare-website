@@ -14,7 +14,8 @@
       "mobile game",
       "pov"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "POV (defend)"
   },
   {
     "id": "2026-W47-2",
@@ -31,7 +32,8 @@
       "coin football",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Wait for it (helper hand)"
   },
   {
     "id": "2026-W47-3",
@@ -48,7 +50,8 @@
       "coin football",
       "classic games"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Nostalgia"
   },
   {
     "id": "2026-W47-4",
@@ -65,7 +68,8 @@
       "football game",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Challenge"
   },
   {
     "id": "2026-W47-5",
@@ -82,7 +86,8 @@
       "football game",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Pro tip"
   },
   {
     "id": "2026-W47-6",
@@ -99,7 +104,8 @@
       "beat my score",
       "puzzle game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Beat my score"
   },
   {
     "id": "2026-W47-7",
@@ -116,7 +122,8 @@
       "puzzle game",
       "focus test"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Speed run"
   },
   {
     "id": "2026-W48-1",
@@ -133,7 +140,8 @@
       "mobile game",
       "hard mode"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Rate this goal (1–10)"
   },
   {
     "id": "2026-W48-2",
@@ -150,7 +158,8 @@
       "mobile game",
       "tutorial"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "How to play (3 steps)"
   },
   {
     "id": "2026-W48-3",
@@ -167,7 +176,8 @@
       "coin football",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Challenge (can you stop this?)"
   },
   {
     "id": "2026-W48-4",
@@ -184,7 +194,8 @@
       "mobile game",
       "goals"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Fast compilation (3 goals in 15 s)"
   },
   {
     "id": "2026-W48-5",
@@ -201,7 +212,8 @@
       "football game",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "POV (corner shot)"
   },
   {
     "id": "2026-W48-6",
@@ -218,7 +230,8 @@
       "quiz",
       "puzzle game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Viewer memory test"
   },
   {
     "id": "2026-W48-7",
@@ -235,7 +248,8 @@
       "number span",
       "brain training"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "New update: 4 games in 1"
   },
   {
     "id": "2026-W49-1",
@@ -252,7 +266,8 @@
       "mobile game",
       "guess"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Guess: goal or save?"
   },
   {
     "id": "2026-W49-2",
@@ -269,7 +284,8 @@
       "mobile game",
       "sound on"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Sound on / satisfying"
   },
   {
     "id": "2026-W49-3",
@@ -286,7 +302,8 @@
       "mobile game",
       "table games"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Quick quiz (which flick is legal?)"
   },
   {
     "id": "2026-W49-4",
@@ -303,7 +320,8 @@
       "football game",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Did you know? (golden nail = extra shot)"
   },
   {
     "id": "2026-W49-5",
@@ -320,7 +338,8 @@
       "football game",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Wait for it (straight shot)"
   },
   {
     "id": "2026-W49-6",
@@ -337,7 +356,8 @@
       "brain game",
       "memory test"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Eye test: what's missing?"
   },
   {
     "id": "2026-W49-7",
@@ -354,7 +374,8 @@
       "brain training",
       "quiz"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Number Span (remember 3 digits)"
   },
   {
     "id": "2026-W50-1",
@@ -371,7 +392,8 @@
       "mobile game",
       "table football"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Result first + rewind (how did it go in?)"
   },
   {
     "id": "2026-W50-2",
@@ -388,7 +410,8 @@
       "coin football",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Plot twist (easy goal… SAVED)"
   },
   {
     "id": "2026-W50-3",
@@ -405,7 +428,8 @@
       "coin football",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Score/record (Hard: 0–3 in 18 seconds)"
   },
   {
     "id": "2026-W50-4",
@@ -422,7 +446,8 @@
       "classic game",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Nostalgia (remember nail football?)"
   },
   {
     "id": "2026-W50-5",
@@ -439,7 +464,8 @@
       "football game",
       "mobile game"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Don't blink (0.3 s goal in slow-mo)"
   },
   {
     "id": "2026-W50-6",
@@ -456,7 +482,8 @@
       "brain game",
       "puzzle"
     ],
-    "status": "ready"
+    "status": "ready",
+    "concept": "Card Match 3-second memory test"
   },
   {
     "id": "2026-W50-7",
@@ -472,6 +499,133 @@
       "morning routine",
       "brain games",
       "memory game"
+    ],
+    "status": "ready",
+    "concept": "Daily routine (brain warm-up, 4 games)"
+  },
+  {
+    "id": "2026-W51-1",
+    "game": "Penny Football",
+    "url": "https://nsaresmartsolutions.com/media/2026-W51/penny-1.mp4",
+    "cover": "https://nsaresmartsolutions.com/media/2026-W51/penny-1.jpg",
+    "concept": "Commentator-style match call",
+    "hook": "Live commentary: 0–2 → GOAL 0–3",
+    "caption": "Welcome to the desk derby! 🎙️ The computer leads 2–0... and here comes the shot.\nCoin football, called like a real match. Could you stop it? 🧤\n\nFree on iOS & Android – search \"Penny Football\" in your app store!\n\n#pennyfootball #commentary #coinfootball #goal #mobilegames #tablegames",
+    "youtube_title": "Desk derby 🎙️ Live commentary of a coin football goal #shorts",
+    "tags": [
+      "penny football",
+      "coin football",
+      "match commentary",
+      "mobile game",
+      "table football"
+    ],
+    "status": "ready"
+  },
+  {
+    "id": "2026-W51-2",
+    "game": "Nail Football",
+    "url": "https://nsaresmartsolutions.com/media/2026-W51/nail-1.mp4",
+    "cover": "https://nsaresmartsolutions.com/media/2026-W51/nail-1.jpg",
+    "concept": "How to play mini guide",
+    "hook": "Never played nail football? 20-second guide",
+    "caption": "Never played nail football? 🔨⚽ Pull back, let go, bounce off the nails, score at the top.\nHit a golden nail for an extra shot! ✨\n\nFree on iOS & Android – search \"Nail Football\" in your app store!\n\n#nailfootball #howtoplay #tablegames #football #mobilegames #tutorial",
+    "youtube_title": "How to play nail football in 20 seconds 🔨⚽ #shorts",
+    "tags": [
+      "nail football",
+      "how to play",
+      "table football",
+      "football game",
+      "mobile game"
+    ],
+    "status": "ready"
+  },
+  {
+    "id": "2026-W51-3",
+    "game": "Memory Grid",
+    "url": "https://nsaresmartsolutions.com/media/2026-W51/mg-1.mp4",
+    "cover": "https://nsaresmartsolutions.com/media/2026-W51/mg-1.jpg",
+    "concept": "Did you know? (fact + test)",
+    "hook": "Did you know? ~7 numbers in your head",
+    "caption": "Did you know? 🧠 Most people can hold only about 7 numbers in their head.\nTest yours with Number Span: it starts with 3 digits and adds one every level. How far can you get?\n\nFree on iOS & Android – search \"Memory Grid\" in your app store!\n\nMusic: \"Energetic Stylish\" by Sevennotes (CC BY 3.0)\n\n#memorygrid #didyouknow #memorytest #braingames #numberspan #mobilegames",
+    "youtube_title": "Can you remember 7 numbers? 🧠 Most people can't #shorts",
+    "tags": [
+      "memory grid",
+      "number span",
+      "memory test",
+      "brain game",
+      "did you know"
+    ],
+    "status": "ready"
+  },
+  {
+    "id": "2026-W51-4",
+    "game": "Penny Football",
+    "url": "https://nsaresmartsolutions.com/media/2026-W51/penny-2.mp4",
+    "cover": "https://nsaresmartsolutions.com/media/2026-W51/penny-2.jpg",
+    "concept": "Master it fast: 3 tips",
+    "hook": "3 tips to beat the computer",
+    "caption": "3 tips to beat the computer 🪙\n1) Flick through the gap 2) Never hit another coin 3) Shoot when the other half glows green ✅\n\nFree on iOS & Android – search \"Penny Football\" in your app store!\n\n#pennyfootball #protips #coinfootball #howto #mobilegames #tablegames",
+    "youtube_title": "3 tips to beat the computer in Penny Football 🪙 #shorts",
+    "tags": [
+      "penny football",
+      "tips",
+      "coin football",
+      "how to win",
+      "mobile game"
+    ],
+    "status": "ready"
+  },
+  {
+    "id": "2026-W51-5",
+    "game": "Memory Grid",
+    "url": "https://nsaresmartsolutions.com/media/2026-W51/mg-2.mp4",
+    "cover": "https://nsaresmartsolutions.com/media/2026-W51/mg-2.jpg",
+    "concept": "Relatable story (forgot why I walked in)",
+    "hook": "You walk into the kitchen... and forget why",
+    "caption": "You walk into the kitchen... and forget why 🤦 Happens to everyone!\nA fun little memory workout: Card Match and What's Missing? – 4 quick games in one app.\n\nFree on iOS & Android – search \"Memory Grid\" in your app store!\n\nMusic: \"Energetic Stylish\" by Sevennotes (CC BY 3.0)\n\n#memorygrid #relatable #memory #braingames #mobilegames #puzzle",
+    "youtube_title": "Walked into the kitchen and forgot why? 🤦🧠 #shorts",
+    "tags": [
+      "memory grid",
+      "memory game",
+      "brain games",
+      "card match",
+      "relatable"
+    ],
+    "status": "ready"
+  },
+  {
+    "id": "2026-W51-6",
+    "game": "Penny Football",
+    "url": "https://nsaresmartsolutions.com/media/2026-W51/penny-3.mp4",
+    "cover": "https://nsaresmartsolutions.com/media/2026-W51/penny-3.jpg",
+    "concept": "Beginner vs Pro",
+    "hook": "Beginner vs Pro (crash vs calm goal)",
+    "caption": "Beginner vs Pro 🪙 The beginner rushes and crashes into a coin. The pro stays calm: press, pass, pass... GOAL! 😎\nWhich one are you? Comment 👇\n\nFree on iOS & Android – search \"Penny Football\" in your app store!\n\n#pennyfootball #beginnervspro #coinfootball #goal #mobilegames #whichoneareyou",
+    "youtube_title": "Beginner vs Pro in coin football 🪙 Which one are you? #shorts",
+    "tags": [
+      "penny football",
+      "beginner vs pro",
+      "coin football",
+      "mobile game",
+      "table football"
+    ],
+    "status": "ready"
+  },
+  {
+    "id": "2026-W51-7",
+    "game": "Nail Football",
+    "url": "https://nsaresmartsolutions.com/media/2026-W51/nail-2.mp4",
+    "cover": "https://nsaresmartsolutions.com/media/2026-W51/nail-2.jpg",
+    "concept": "New feature: Nail Football 2.0",
+    "hook": "Nail Football 2.0 is here",
+    "caption": "Nail Football 2.0 is here! 🔥 New look, sparks and slow-motion goals.\nShare your winning goal as a short video, earn coins and levels, and design your own field. 🔨\n\nFree on iOS & Android – search \"Nail Football\" in your app store!\n\n#nailfootball #update #newupdate #football #mobilegames #tablegames",
+    "youtube_title": "Nail Football 2.0 is here 🔥 Slow-mo goals & more #shorts",
+    "tags": [
+      "nail football",
+      "nail football 2.0",
+      "game update",
+      "football game",
+      "mobile game"
     ],
     "status": "ready"
   }
