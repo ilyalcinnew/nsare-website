@@ -667,24 +667,6 @@
   },
   {
     "id": "2026-W52-3",
-    "game": "Memory Grid",
-    "url": "https://nsaresmartsolutions.com/media/2026-W52/mg-1.mp4",
-    "cover": "https://nsaresmartsolutions.com/media/2026-W52/mg-1.jpg",
-    "concept": "Find your level (turtle, rabbit, pro)",
-    "hook": "Turtle, rabbit or pro? Find your level",
-    "caption": "Turtle 🐢, Rabbit 🐇 or Pro? Watch the blue tiles and find your level.\nDid you get all three at the end? Tell me below 👇\n\nFree on iOS & Android – search \"Memory Grid\" in your app store!\n\nMusic: \"Energetic Stylish\" by Sevennotes (CC BY 3.0)\n\n#memorygrid #memorytest #braingames #whatsyourlevel #mobilegames #puzzle",
-    "youtube_title": "Turtle, rabbit or pro? 🧠 Find your memory level #shorts",
-    "tags": [
-      "memory grid",
-      "memory test",
-      "brain game",
-      "memory level",
-      "mobile game"
-    ],
-    "status": "ready"
-  },
-  {
-    "id": "2026-W52-4",
     "game": "Penny Football",
     "url": "https://nsaresmartsolutions.com/media/2026-W52/penny-1.mp4",
     "cover": "https://nsaresmartsolutions.com/media/2026-W52/penny-1.jpg",
@@ -703,7 +685,7 @@
     "status": "ready"
   },
   {
-    "id": "2026-W52-5",
+    "id": "2026-W52-4",
     "game": "Memory Grid",
     "url": "https://nsaresmartsolutions.com/media/2026-W52/mg-2.mp4",
     "cover": "https://nsaresmartsolutions.com/media/2026-W52/mg-2.jpg",
@@ -719,6 +701,24 @@
       "brain games"
     ],
     "publish_on": "2027-01-01",
+    "status": "ready"
+  },
+  {
+    "id": "2026-W52-5",
+    "game": "Memory Grid",
+    "url": "https://nsaresmartsolutions.com/media/2026-W52/mg-1.mp4",
+    "cover": "https://nsaresmartsolutions.com/media/2026-W52/mg-1.jpg",
+    "concept": "Find your level (turtle, rabbit, pro)",
+    "hook": "Turtle, rabbit or pro? Find your level",
+    "caption": "Turtle 🐢, Rabbit 🐇 or Pro? Watch the blue tiles and find your level.\nDid you get all three at the end? Tell me below 👇\n\nFree on iOS & Android – search \"Memory Grid\" in your app store!\n\nMusic: \"Energetic Stylish\" by Sevennotes (CC BY 3.0)\n\n#memorygrid #memorytest #braingames #whatsyourlevel #mobilegames #puzzle",
+    "youtube_title": "Turtle, rabbit or pro? 🧠 Find your memory level #shorts",
+    "tags": [
+      "memory grid",
+      "memory test",
+      "brain game",
+      "memory level",
+      "mobile game"
+    ],
     "status": "ready"
   },
   {
