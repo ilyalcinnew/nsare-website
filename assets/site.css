@@ -79,7 +79,6 @@ a:hover { text-decoration-thickness: 2px; }
 .badges a { display: block; line-height: 0; border-radius: 8px; }
 .badges .apple img { height: 44px; width: auto; }
 .badges .google img { height: 66px; width: auto; margin: -11px -10px; } /* PNG has built-in clear space */
-.badges .soon { font-size: 13px; font-weight: 800; color: var(--muted); }
 .game .links { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
 .game .links a { color: var(--muted); }
 
