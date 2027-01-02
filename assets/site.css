@@ -55,8 +55,17 @@ a:hover { text-decoration-thickness: 2px; }
 .hero .intro { margin: 18px auto 0; max-width: 34ch; color: var(--muted); font-size: 16px; }
 
 .games { display: grid; gap: 20px; grid-template-columns: 1fr; padding: 12px 0 40px; }
-@media (min-width: 760px) { .games { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1040px) { .games { grid-template-columns: repeat(4, 1fr); } }
+/* Five games: the last row is centred (2+2+1 on tablets, 3+2 on desktop) */
+@media (min-width: 760px) and (max-width: 1039.98px) {
+  .games { grid-template-columns: repeat(4, 1fr); }
+  .game { grid-column: span 2; }
+  .game:nth-child(5) { grid-column: 2 / span 2; }
+}
+@media (min-width: 1040px) {
+  .games { grid-template-columns: repeat(6, 1fr); }
+  .game { grid-column: span 2; }
+  .game:nth-child(4) { grid-column: 2 / span 2; }
+}
 
 .game {
   background: var(--surface);
